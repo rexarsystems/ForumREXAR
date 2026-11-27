@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.3 — stable release (November 2026)
+
+The third release. Every new option starts off, so a forum looks the same after the update until the director turns things on. Docker tags: `latest`, `v2.3.0`, `2.3.0` and `2.3`.
+
+- **Appearance tab:** the director changes the forum's colours from the control panel, page by page (home, forums, topics, profile, the dock pages): the main colour of headers and buttons, the light colour of pills, the dotted frames and the links, plus titles, names, dates and fonts. Colour codes can be typed or pasted, one page's colours can be applied to all pages, and each page has a reset. Dark-mode colours follow automatically, and a woff2 font can be uploaded and is kept inside the forum.
+- **Subforums**, one level: a forum can sit under another forum of the same category. The parent's row on the front page lists them, adds up their topics, replies and members, and shows their newest last reply and their moderators; the parent's page lists them above its topics.
+- **Ranks tab:** rename the staff ranks and change their colours, rename the member levels and their post thresholds, and set the post stars. The colours apply everywhere, dark mode included.
+- **Optional email activation:** new members get an activation link by email; they can browse but not post until they activate, and can ask for a new link. The control panel counts the memberships waiting for activation and the director can activate them by hand. Existing members count as activated. Set up the mail (SMTP) first.
+- **New-member moderation:** the director sets how many of a new member's first posts wait for approval (0 = off); staff are exempt. Three orange dots on the moderation icon of the dock show posts waiting, and the approver's name is recorded.
+- **Custom profile fields:** the director adds fields (text or number) with "Add a new field" next to "Add a new member", and chooses whether visitors or members only see them. Members fill them in their own profile.
+- **Pin the side menu:** a pin button in the member card keeps the menu open as a column beside the page on computers.
+- **Page size A- A+:** in the display options, from 70% to 150%; the side menu, the dock and the pop-up menus keep their size. Saved on the device.
+- **Registration fields:** region, occupation and age from the registration form are now saved and shown in the profile (all optional).
+- **Closing registration works:** unticking "Allow new registrations" now shows a notice instead of the registration pages and refuses sign-ups. Members added from the control panel are not affected. The unused "Allow all members to create topics" switch was removed.
+- **Fixes:** a like or quote notice shows once and opening the topic marks it read; links to other sites that look like forum links no longer turn into topic pills; saving the settings no longer sends the mail password back to the page.
+- English pack updated.
+
 ## 2.2 (November 2026)
 
 Versions now go up in small steps: 2.0 was the second release, 2.1 and 2.2 are the updates after it, and the next stable release is 2.3. Docker tags: `latest`, `v2.2.0`, `2.2.0` and `2.2`.

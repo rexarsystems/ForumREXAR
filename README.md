@@ -44,6 +44,8 @@ ForumREXAR is written in Go and ships as a single Docker image. Posts are stored
 
 ### Community
 - Categories, forums and topics in the classic forum layout, with pinned, featured, locked and hidden topics.
+- **Subforums** (one level), listed in their parent forum's row with its totals and newest reply.
+- **Pin the side menu** beside the page on computers, and **page size A- A+** (70% to 150%) for comfortable reading.
 - A per-member choice between the classic forum list and a boxed layout of the forums.
 - Quick reply with a full rich-text editor, quotes, @mentions, likes and topic follow.
 - **Drafts:** what you type in a topic, reply, edit or private message is saved in your browser, and you are asked before leaving a page with unsent text.
@@ -64,6 +66,13 @@ ForumREXAR is written in Go and ships as a single Docker image. Posts are stored
 - Pin, lock, hide, delete and restore topics and replies, with a trash for deleted items.
 - Moderation messages sent in the forum's name, member reports and a complaints box per forum.
 - Penalties with a history, and a full change history for every topic.
+- **New-member moderation:** a new member's first posts can wait for approval, with a live counter for the staff.
+- **Optional email activation** of new memberships, and a switch to close registration.
+
+### Customisation
+- **Appearance tab:** change the colours of every page and upload your own font, with dark-mode colours made automatically.
+- **Ranks tab:** rename the staff ranks and member levels, and change their colours, post thresholds and stars.
+- **Custom profile fields** (text or number), shown to visitors or to members only.
 
 ### Languages and direction
 - Every page, email, chat message and notice can be translated.

@@ -14168,4 +14168,844 @@
     <ar>(إعداد المنتدى لأول مرة)</ar>
     <text>(first-time forum setup)</text>
   </phrase>
+  <phrase>
+    <ar>رقابة مشاركات الأعضاء الجدد (عدد أول المشاركات التي تنتظر موافقة الإشراف):</ar>
+    <text>New members' posts under moderation (how many first posts wait for approval):</text>
+  </phrase>
+  <phrase>
+    <ar>0 = بلا رقابة. يستثنى المدير ونائبه والمراقبون ونوابهم والمشرفون.</ar>
+    <text>0 = no moderation. The director, the deputy director, supervisors, deputy supervisors and moderators are never held.</text>
+  </phrase>
+  <phrase>
+    <ar>تمت الموافقة على الموضوع بواسطة</ar>
+    <text>Topic approved by</text>
+  </phrase>
+  <phrase>
+    <ar>تمت الموافقة على الرد بواسطة</ar>
+    <text>Reply approved by</text>
+  </phrase>
+  <phrase>
+    <ar>تمت الموافقة على الموضوع بواسطة %s</ar>
+    <text>Topic approved by %s</text>
+  </phrase>
+  <phrase>
+    <ar>تمت الموافقة على الرد بواسطة %s</ar>
+    <text>Reply approved by %s</text>
+  </phrase>
+  <phrase>
+    <ar>تعيين %s للقسم الرئيسي: %s</ar>
+    <text>Appointed %s for the main category: %s</text>
+  </phrase>
+  <phrase>
+    <ar>تحديث مراقب ونائب القسم الرئيسي: %s</ar>
+    <text>Updated the supervisor and deputy of the main category: %s</text>
+  </phrase>
+  <phrase>
+    <ar>تعذر إرسال رسالة التفعيل الآن بسبب مشكلة في خادم البريد. يمكنك طلب رابط جديد بعد قليل، أو التواصل مع إدارة المنتديات لتفعيل عضويتك.</ar>
+    <text>The activation email could not be sent right now because of a mail server problem. You can ask for a new link in a little while, or contact the forum administration to activate your membership.</text>
+  </phrase>
+  <phrase>
+    <ar>تم إرسال رابط التفعيل قبل قليل، الرجاء الانتظار دقيقة ثم المحاولة مرة أخرى.</ar>
+    <text>An activation link was sent a moment ago. Please wait a minute and try again.</text>
+  </phrase>
+  <phrase>
+    <ar>رابط التفعيل غير صحيح أو تم استخدام رابط أحدث منه.</ar>
+    <text>This activation link is not valid, or a newer link has been sent since.</text>
+  </phrase>
+  <phrase>
+    <ar>انتهت صلاحية رابط التفعيل (24 ساعة)، الرجاء طلب رابط جديد.</ar>
+    <text>This activation link has expired (24 hours). Please ask for a new one.</text>
+  </phrase>
+  <phrase>
+    <ar>تم تفعيل عضويتك بنجاح</ar>
+    <text>Your membership is now active</text>
+  </phrase>
+  <phrase>
+    <ar>يمكنك الآن المشاركة في المنتديات بكتابة المواضيع والردود والرسائل.</ar>
+    <text>You can now take part in the forums: write topics, replies and messages.</text>
+  </phrase>
+  <phrase>
+    <ar>تعذر تفعيل العضوية</ar>
+    <text>The membership could not be activated</text>
+  </phrase>
+  <phrase>
+    <ar>سجل دخولك بعضويتك لطلب رابط جديد.</ar>
+    <text>Sign in with your membership to ask for a new link.</text>
+  </phrase>
+  <phrase>
+    <ar>عضويتك بانتظار التفعيل</ar>
+    <text>Your membership is waiting for activation</text>
+  </phrase>
+  <phrase>
+    <ar>أرسلنا رابط التفعيل إلى بريدك الإلكتروني. افتح الرسالة واضغط الرابط لتفعيل عضويتك، وحتى ذلك الوقت يمكنك تصفح المنتديات فقط.</ar>
+    <text>We sent an activation link to your email. Open the message and click the link to activate your membership. Until then you can only browse the forums.</text>
+  </phrase>
+  <phrase>
+    <ar>أرسلنا رابط تفعيل جديد</ar>
+    <text>We sent a new activation link</text>
+  </phrase>
+  <phrase>
+    <ar>افتح الرسالة الجديدة واضغط الرابط خلال 24 ساعة. الروابط السابقة لم تعد تعمل. إذا لم تجد الرسالة فابحث عنها في مجلد البريد غير المرغوب فيه.</ar>
+    <text>Open the new message and click the link within 24 hours. Earlier links no longer work. If you cannot find the message, look in your spam folder.</text>
+  </phrase>
+  <phrase>
+    <ar>تم تفعيل العضوية بنجاح</ar>
+    <text>The membership has been activated</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن تفعيل هذا الخيار قبل ضبط وتفعيل خادم البريد (SMTP) من تبويب إعدادات البريد.</ar>
+    <text>This option cannot be turned on before the mail server (SMTP) is set up and enabled in the mail settings tab.</text>
+  </phrase>
+  <phrase>
+    <ar>تم إيقاف تفعيل العضويات بالبريد الإلكتروني</ar>
+    <text>Email activation of memberships is now off</text>
+  </phrase>
+  <phrase>
+    <ar>تم تشغيل تفعيل العضويات الجديدة بالبريد الإلكتروني</ar>
+    <text>Email activation of new memberships is now on</text>
+  </phrase>
+  <phrase>
+    <ar>عضويتك بانتظار التفعيل: الرجاء فتح رابط التفعيل المرسل إلى بريدك الإلكتروني أولاً.</ar>
+    <text>Your membership is waiting for activation: please open the activation link sent to your email first.</text>
+  </phrase>
+  <phrase>
+    <ar>أرسلنا رابط التفعيل إلى بريدك الإلكتروني. افتح الرسالة واضغط الرابط خلال 24 ساعة، وحتى ذلك الوقت يمكنك تصفح المنتديات فقط.</ar>
+    <text>We sent an activation link to your email. Open the message and click the link within 24 hours. Until then you can only browse the forums.</text>
+  </phrase>
+  <phrase>
+    <ar>تم تسجيل عضويتك، بقي تفعيلها</ar>
+    <text>Your membership is registered, it only needs activating</text>
+  </phrase>
+  <phrase>
+    <ar>تم تحديث بريدك الإلكتروني، وأرسلنا رابط التفعيل إلى البريد الجديد.</ar>
+    <text>Your email has been updated, and we sent the activation link to the new address.</text>
+  </phrase>
+  <phrase>
+    <ar>تم تحديث بريدك الإلكتروني، وتعذر إرسال رابط التفعيل الآن. اطلب رابطاً جديداً بعد قليل.</ar>
+    <text>Your email has been updated, but the activation link could not be sent right now. Ask for a new link in a little while.</text>
+  </phrase>
+  <phrase>
+    <ar>إرسال رابط تفعيل جديد</ar>
+    <text>Send a new activation link</text>
+  </phrase>
+  <phrase>
+    <ar>تغيير البريد الإلكتروني</ar>
+    <text>Change the email address</text>
+  </phrase>
+  <phrase>
+    <ar>تصفح المنتديات</ar>
+    <text>Browse the forums</text>
+  </phrase>
+  <phrase>
+    <ar>إضغط هنا للدخول للمنتديات</ar>
+    <text>Click here to enter the forums</text>
+  </phrase>
+  <phrase>
+    <ar>* سيصلك على هذا البريد رابط لتفعيل عضويتك</ar>
+    <text>* A link to activate your membership will be sent to this email</text>
+  </phrase>
+  <phrase>
+    <ar>تفعيل العضويات الجديدة عن طريق البريد الإلكتروني</ar>
+    <text>Activate new memberships by email</text>
+  </phrase>
+  <phrase>
+    <ar>يحفظ فور تغييره، ويحتاج ضبط وتفعيل خادم البريد (SMTP) أولاً. العضو الجديد يتصفح فقط حتى يفتح الرابط المرسل لبريده، والأعضاء المسجلون قبل تشغيله لا يتأثرون.</ar>
+    <text>Saved as soon as it changes, and needs the mail server (SMTP) set up and enabled first. A new member can only browse until they open the link sent to their email; members who registered before it was turned on are not affected.</text>
+  </phrase>
+  <phrase>
+    <ar>📧 بانتظار التفعيل</ar>
+    <text>📧 Waiting for activation</text>
+  </phrase>
+  <phrase>
+    <ar>تفعيل العضوية بدون انتظار رابط البريد</ar>
+    <text>Activate the membership without waiting for the email link</text>
+  </phrase>
+  <phrase>
+    <ar>✔️ تفعيل</ar>
+    <text>✔️ Activate</text>
+  </phrase>
+  <phrase>
+    <ar>تفعيل العضوية</ar>
+    <text>Membership activation</text>
+  </phrase>
+  <phrase>
+    <ar>تفعيل عضويتك في المنتديات ✉️</ar>
+    <text>Activate your forum membership ✉️</text>
+  </phrase>
+  <phrase>
+    <ar>شكراً لتسجيلك في المنتديات. بقيت خطوة واحدة: اضغط الزر التالي لتأكيد بريدك الإلكتروني وتفعيل عضويتك.</ar>
+    <text>Thank you for registering in the forums. One step is left: click the button below to confirm your email and activate your membership.</text>
+  </phrase>
+  <phrase>
+    <ar>تفعيل عضويتي الآن</ar>
+    <text>Activate my membership now</text>
+  </phrase>
+  <phrase>
+    <ar>إذا لم يعمل الزر فانسخ هذا الرابط وافتحه في المتصفح:</ar>
+    <text>If the button does not work, copy this link and open it in your browser:</text>
+  </phrase>
+  <phrase>
+    <ar>الرابط صالح لمدة 24 ساعة. إذا لم تسجل في المنتديات فتجاهل هذه الرسالة ولن تُفعّل العضوية.</ar>
+    <text>The link is valid for 24 hours. If you did not register in the forums, ignore this message and the membership will not be activated.</text>
+  </phrase>
+  <phrase>
+    <ar>%s - تفعيل عضويتك</ar>
+    <text>%s - Activate your membership</text>
+  </phrase>
+  <phrase>
+    <ar>الرتب ومستويات العضوية</ar>
+    <text>Ranks and member levels</text>
+  </phrase>
+  <phrase>
+    <ar>غيّر أسماء الرتب وألوانها، وأسماء مستويات العضوية ونجوم المشاركات. لا تضاف رتب جديدة ولا تتغير أي صلاحية.</ar>
+    <text>Change the rank names and colours, the member level names and the post stars. No rank is added and no permission changes.</text>
+  </phrase>
+  <phrase>
+    <ar>الرتب الإدارية</ar>
+    <text>Staff ranks</text>
+  </phrase>
+  <phrase>
+    <ar>استرجاع الافتراضي</ar>
+    <text>Restore the defaults</text>
+  </phrase>
+  <phrase>
+    <ar>الاسم الظاهر</ar>
+    <text>Shown name</text>
+  </phrase>
+  <phrase>
+    <ar>اللون</ar>
+    <text>Colour</text>
+  </phrase>
+  <phrase>
+    <ar>نفس لون المدير</ar>
+    <text>Same colour as the director</text>
+  </phrase>
+  <phrase>
+    <ar>اسم المراقب ونائبه والمشرف يظهر قبل اسم القسم في المشاركات والملف الشخصي، مثل: مراقب منتديات التقنية.</ar>
+    <text>The supervisor, deputy supervisor and moderator names come before the section name in posts and profiles, for example: Supervisor of Technology Forums.</text>
+  </phrase>
+  <phrase>
+    <ar>مستويات العضوية</ar>
+    <text>Member levels</text>
+  </phrase>
+  <phrase>
+    <ar>اسم المستوى</ar>
+    <text>Level name</text>
+  </phrase>
+  <phrase>
+    <ar>الاسم للعضوات</ar>
+    <text>Name for female members</text>
+  </phrase>
+  <phrase>
+    <ar>من عدد المشاركات</ar>
+    <text>From posts</text>
+  </phrase>
+  <phrase>
+    <ar>يحصل العضو على المستوى عندما تصل مشاركاته للعدد المكتوب، والمستوى الأول يبدأ من صفر.</ar>
+    <text>A member reaches a level when their posts reach its number; the first level starts at zero.</text>
+  </phrase>
+  <phrase>
+    <ar>نجوم المشاركات</ar>
+    <text>Post stars</text>
+  </phrase>
+  <phrase>
+    <ar>عدد النجوم</ar>
+    <text>Stars</text>
+  </phrase>
+  <phrase>
+    <ar>الشكل</ar>
+    <text>Look</text>
+  </phrase>
+  <phrase>
+    <ar>النجوم خضراء للأعضاء وحمراء للمشرفين، ولا تظهر للمدير والمراقب ونائبه. الصف الأول خمس نجوم ثم يبدأ الصف الثاني.</ar>
+    <text>Stars are green for members and red for moderators, and are not shown for the director, supervisors and deputies. The first row holds five stars, then the second row starts.</text>
+  </phrase>
+  <phrase>
+    <ar>حفظ وتطبيق التغييرات</ar>
+    <text>Save and apply the changes</text>
+  </phrase>
+  <phrase>
+    <ar>تمت إعادة القيم الافتراضية، اضغط حفظ لتطبيقها</ar>
+    <text>The defaults are back; press save to apply them</text>
+  </phrase>
+  <phrase>
+    <ar>هذا الخيار لمدير المنتديات فقط</ar>
+    <text>This option is for the forum director only</text>
+  </phrase>
+  <phrase>
+    <ar>تم حفظ الرتب ومستويات العضوية وتطبيقها على المنتدى</ar>
+    <text>The ranks and member levels are saved and applied to the forum</text>
+  </phrase>
+  <phrase>
+    <ar>لون الرتبة غير صحيح.</ar>
+    <text>The rank colour is not valid.</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن أن يكون لون الرتبة أبيض، لأن الأسماء تكتب على خلفية بيضاء.</ar>
+    <text>A rank colour cannot be white, because names are written on a white background.</text>
+  </phrase>
+  <phrase>
+    <ar>مستويات العضوية غير مكتملة.</ar>
+    <text>The member levels are incomplete.</text>
+  </phrase>
+  <phrase>
+    <ar>عدد المشاركات لكل مستوى يجب أن يكون أكبر من المستوى الذي قبله.</ar>
+    <text>Each level needs more posts than the level before it.</text>
+  </phrase>
+  <phrase>
+    <ar>درجات النجوم غير مكتملة.</ar>
+    <text>The star steps are incomplete.</text>
+  </phrase>
+  <phrase>
+    <ar>عدد المشاركات لكل نجمة يجب أن يكون أكبر من النجمة التي قبلها.</ar>
+    <text>Each star needs more posts than the star before it.</text>
+  </phrase>
+  <phrase>
+    <ar>الرجاء كتابة %s.</ar>
+    <text>Please write the %s.</text>
+  </phrase>
+  <phrase>
+    <ar>%s أطول من 40 حرفاً.</ar>
+    <text>The %s is longer than 40 characters.</text>
+  </phrase>
+  <phrase>
+    <ar>%s يحتوي على رموز غير مسموحة.</ar>
+    <text>The %s has characters that are not allowed.</text>
+  </phrase>
+  <phrase>
+    <ar>اسم الرتبة</ar>
+    <text>rank name</text>
+  </phrase>
+  <phrase>
+    <ar>اسم المستوى للعضوات</ar>
+    <text>level name for female members</text>
+  </phrase>
+  <phrase>
+    <ar>الاسم في أعمدة الرئيسية</ar>
+    <text>Name in the home columns</text>
+  </phrase>
+  <phrase>
+    <ar>الاسم في أعمدة الرئيسية اسم قصير يظهر في رأس عمود الرتبة في جدول الرئيسية وفي قائمة النقاط بجانب المنتدى.</ar>
+    <text>The name in the home columns is a short name shown at the top of the rank's column in the home table and in the dots menu beside each forum.</text>
+  </phrase>
+  <phrase>
+    <ar>اسم العمود</ar>
+    <text>column name</text>
+  </phrase>
+  <phrase>
+    <ar>اسم العمود في الرئيسية أطول من 20 حرفاً.</ar>
+    <text>The home column name is longer than 20 characters.</text>
+  </phrase>
+  <phrase>
+    <ar>إدارة الأعضاء</ar>
+    <text>Member management</text>
+  </phrase>
+  <phrase>
+    <ar>➕ إضافة حقل جديد</ar>
+    <text>➕ Add a new field</text>
+  </phrase>
+  <phrase>
+    <ar>حقول الملف الشخصي</ar>
+    <text>Profile fields</text>
+  </phrase>
+  <phrase>
+    <ar>يعبئها كل عضو من زر التعديل في ملفه الشخصي، وتظهر في جدول بياناته.</ar>
+    <text>Each member fills them from the edit button on their profile, and they show in the profile table.</text>
+  </phrase>
+  <phrase>
+    <ar>اسم الحقل</ar>
+    <text>Field name</text>
+  </phrase>
+  <phrase>
+    <ar>الحدود</ar>
+    <text>Limits</text>
+  </phrase>
+  <phrase>
+    <ar>رقم</ar>
+    <text>Number</text>
+  </phrase>
+  <phrase>
+    <ar>حرفاً كحد أقصى</ar>
+    <text>characters at most</text>
+  </phrase>
+  <phrase>
+    <ar>الجميع (والزوار)</ar>
+    <text>Everyone (visitors too)</text>
+  </phrase>
+  <phrase>
+    <ar>إلى الأعلى</ar>
+    <text>Move up</text>
+  </phrase>
+  <phrase>
+    <ar>إلى الأسفل</ar>
+    <text>Move down</text>
+  </phrase>
+  <phrase>
+    <ar>مثال: العمر، الهواية، الموقع</ar>
+    <text>For example: age, hobby, website</text>
+  </phrase>
+  <phrase>
+    <ar>أقصى عدد للحروف</ar>
+    <text>Most characters</text>
+  </phrase>
+  <phrase>
+    <ar>أقل قيمة</ar>
+    <text>Lowest value</text>
+  </phrase>
+  <phrase>
+    <ar>أعلى قيمة</ar>
+    <text>Highest value</text>
+  </phrase>
+  <phrase>
+    <ar>حفظ الحقل</ar>
+    <text>Save the field</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن تغيير نوع الحقل بعد إنشائه.</ar>
+    <text>A field type cannot change after it is created.</text>
+  </phrase>
+  <phrase>
+    <ar>حذف هذا الحقل يحذف إجابات كل الأعضاء عليه نهائياً. هل أنت متأكد؟</ar>
+    <text>Deleting this field deletes every member's answer to it for good. Are you sure?</text>
+  </phrase>
+  <phrase>
+    <ar>تم تعديل الحقل بنجاح</ar>
+    <text>The field has been changed</text>
+  </phrase>
+  <phrase>
+    <ar>تمت إضافة الحقل بنجاح، ويظهر الآن في الملف الشخصي للأعضاء</ar>
+    <text>The field has been added and now shows in member profiles</text>
+  </phrase>
+  <phrase>
+    <ar>تم ترتيب الحقول</ar>
+    <text>The fields have been reordered</text>
+  </phrase>
+  <phrase>
+    <ar>تم حذف الحقل وإجابات الأعضاء عليه</ar>
+    <text>The field and the members' answers to it have been deleted</text>
+  </phrase>
+  <phrase>
+    <ar>الرجاء كتابة اسم الحقل.</ar>
+    <text>Please write the field name.</text>
+  </phrase>
+  <phrase>
+    <ar>اسم الحقل أطول من 40 حرفاً.</ar>
+    <text>The field name is longer than 40 characters.</text>
+  </phrase>
+  <phrase>
+    <ar>اسم الحقل يحتوي على رموز غير مسموحة.</ar>
+    <text>The field name has characters that are not allowed.</text>
+  </phrase>
+  <phrase>
+    <ar>أقصى طول للنص هو %d حرفاً.</ar>
+    <text>The longest text allowed is %d characters.</text>
+  </phrase>
+  <phrase>
+    <ar>حدود الرقم كبيرة جداً.</ar>
+    <text>The number limits are too large.</text>
+  </phrase>
+  <phrase>
+    <ar>أقل قيمة للرقم يجب ألا تكون أكبر من أعلى قيمة.</ar>
+    <text>The lowest value cannot be above the highest value.</text>
+  </phrase>
+  <phrase>
+    <ar>نوع الحقل غير صحيح.</ar>
+    <text>The field type is not valid.</text>
+  </phrase>
+  <phrase>
+    <ar>يوجد حقل آخر بنفس الاسم.</ar>
+    <text>Another field has the same name.</text>
+  </phrase>
+  <phrase>
+    <ar>الحد الأقصى %d حقلاً.</ar>
+    <text>At most %d fields.</text>
+  </phrase>
+  <phrase>
+    <ar>الحقل غير موجود.</ar>
+    <text>The field does not exist.</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن تغيير نوع الحقل بعد إنشائه، احذفه وأنشئ حقلاً جديداً.</ar>
+    <text>A field type cannot change after it is created; delete it and create a new field.</text>
+  </phrase>
+  <phrase>
+    <ar>%s: الرجاء كتابة رقم صحيح.</ar>
+    <text>%s: please write a whole number.</text>
+  </phrase>
+  <phrase>
+    <ar>%s: يجب أن يكون الرقم بين %d و %d.</ar>
+    <text>%s: the number must be between %d and %d.</text>
+  </phrase>
+  <phrase>
+    <ar>%s: النص أطول من %d حرفاً.</ar>
+    <text>%s: the text is longer than %d characters.</text>
+  </phrase>
+  <phrase>
+    <ar>المظاهر</ar>
+    <text>Appearance</text>
+  </phrase>
+  <phrase>
+    <ar>غيّر ألوان وخطوط أجزاء المنتدى. ألوان الوضع الليلي تُشتق تلقائياً، و«استرجاع الافتراضي» يعيد كل جزء لشكله الأصلي.</ar>
+    <text>Change the colours and fonts of parts of the forum. Dark mode colours are made automatically, and "Restore the defaults" brings each part back to its own look.</text>
+  </phrase>
+  <phrase>
+    <ar>خط مرفوع للمنتدى</ar>
+    <text>Uploaded font</text>
+  </phrase>
+  <phrase>
+    <ar>منتديات ريكسار أبجد هوز</ar>
+    <text>Rexar Forums sample text</text>
+  </phrase>
+  <phrase>
+    <ar>🗑️ حذف الخط</ar>
+    <text>🗑️ Delete the font</text>
+  </phrase>
+  <phrase>
+    <ar>لا يوجد خط مرفوع.</ar>
+    <text>No font has been uploaded.</text>
+  </phrase>
+  <phrase>
+    <ar>استبدال الخط</ar>
+    <text>Replace the font</text>
+  </phrase>
+  <phrase>
+    <ar>📁 رفع خط (woff2)</ar>
+    <text>📁 Upload a font (woff2)</text>
+  </phrase>
+  <phrase>
+    <ar>ملف بصيغة woff2 حتى 3 ميجابايت، يُحفظ داخل المنتدى ولا يُحمَّل من أي موقع خارجي. بعد رفعه يظهر في قوائم الخطوط باسم «الخط المرفوع».</ar>
+    <text>A woff2 file up to 3 MB, kept inside the forum and never loaded from another site. Once uploaded it appears in the font menus as "Uploaded font".</text>
+  </phrase>
+  <phrase>
+    <ar>الخط الحالي</ar>
+    <text>Current font</text>
+  </phrase>
+  <phrase>
+    <ar>الخط المرفوع</ar>
+    <text>Uploaded font</text>
+  </phrase>
+  <phrase>
+    <ar>حذف الخط المرفوع؟ الأجزاء التي تستخدمه ترجع لخطها الأصلي.</ar>
+    <text>Delete the uploaded font? The parts that use it go back to their own font.</text>
+  </phrase>
+  <phrase>
+    <ar>أقسام الرئيسية</ar>
+    <text>Home categories</text>
+  </phrase>
+  <phrase>
+    <ar>خلفية ترويسة القسم</ar>
+    <text>Category header background</text>
+  </phrase>
+  <phrase>
+    <ar>نص ترويسة القسم</ar>
+    <text>Category header text</text>
+  </phrase>
+  <phrase>
+    <ar>خط ترويسة القسم</ar>
+    <text>Category header font</text>
+  </phrase>
+  <phrase>
+    <ar>إطار الأقسام والفواصل</ar>
+    <text>Category frame and dividers</text>
+  </phrase>
+  <phrase>
+    <ar>خلفية أسطر المنتديات</ar>
+    <text>Forum rows background</text>
+  </phrase>
+  <phrase>
+    <ar>أسماء المنتديات</ar>
+    <text>Forum names</text>
+  </phrase>
+  <phrase>
+    <ar>لون اسم المنتدى</ar>
+    <text>Forum name colour</text>
+  </phrase>
+  <phrase>
+    <ar>لون الاسم عند مرور الماوس</ar>
+    <text>Name colour on mouse over</text>
+  </phrase>
+  <phrase>
+    <ar>لون وصف المنتدى</ar>
+    <text>Forum description colour</text>
+  </phrase>
+  <phrase>
+    <ar>خط اسم المنتدى</ar>
+    <text>Forum name font</text>
+  </phrase>
+  <phrase>
+    <ar>عناوين المواضيع</ar>
+    <text>Topic titles</text>
+  </phrase>
+  <phrase>
+    <ar>لون عنوان الموضوع</ar>
+    <text>Topic title colour</text>
+  </phrase>
+  <phrase>
+    <ar>لون العنوان عند مرور الماوس</ar>
+    <text>Title colour on mouse over</text>
+  </phrase>
+  <phrase>
+    <ar>خط عنوان الموضوع</ar>
+    <text>Topic title font</text>
+  </phrase>
+  <phrase>
+    <ar>أسماء الكتّاب</ar>
+    <text>Author names</text>
+  </phrase>
+  <phrase>
+    <ar>خط أسماء الأعضاء (الألوان من تبويب الرتب)</ar>
+    <text>Member names font (colours come from the ranks tab)</text>
+  </phrase>
+  <phrase>
+    <ar>لون التاريخ والوقت</ar>
+    <text>Date and time colour</text>
+  </phrase>
+  <phrase>
+    <ar>خط التاريخ والوقت</ar>
+    <text>Date and time font</text>
+  </phrase>
+  <phrase>
+    <ar>شريط الأدوات السفلي</ar>
+    <text>Bottom dock</text>
+  </phrase>
+  <phrase>
+    <ar>خلفية الشريط</ar>
+    <text>Dock background</text>
+  </phrase>
+  <phrase>
+    <ar>لون الأيقونات</ar>
+    <text>Icon colour</text>
+  </phrase>
+  <phrase>
+    <ar>لون الأيقونة النشطة وعند مرور الماوس</ar>
+    <text>Active icon and mouse-over colour</text>
+  </phrase>
+  <phrase>
+    <ar>تم حفظ المظهر وتطبيقه على المنتدى</ar>
+    <text>The appearance is saved and applied to the forum</text>
+  </phrase>
+  <phrase>
+    <ar>خيار مظهر غير معروف.</ar>
+    <text>Unknown appearance option.</text>
+  </phrase>
+  <phrase>
+    <ar>لون غير صحيح في: </ar>
+    <text>Colour not valid in: </text>
+  </phrase>
+  <phrase>
+    <ar>خط غير معروف في: </ar>
+    <text>Unknown font in: </text>
+  </phrase>
+  <phrase>
+    <ar>ارفع ملف الخط أولاً قبل اختياره.</ar>
+    <text>Upload the font file before choosing it.</text>
+  </phrase>
+  <phrase>
+    <ar>الرجاء اختيار ملف خط بصيغة woff2 لا يزيد عن 3 ميجابايت</ar>
+    <text>Please choose a woff2 font file of at most 3 MB</text>
+  </phrase>
+  <phrase>
+    <ar>الملف ليس خطاً بصيغة woff2</ar>
+    <text>The file is not a woff2 font</text>
+  </phrase>
+  <phrase>
+    <ar>تم رفع الخط، ويمكنك اختياره الآن من قوائم الخطوط</ar>
+    <text>The font is uploaded; you can choose it in the font menus now</text>
+  </phrase>
+  <phrase>
+    <ar>تم حذف الخط المرفوع، ورجعت الأجزاء التي تستخدمه لخطها الأصلي</ar>
+    <text>The uploaded font is deleted, and the parts that used it are back to their own font</text>
+  </phrase>
+  <phrase>
+    <ar>لكل صفحة ألوانها: اللون الأساسي يغيّر كل الترويسات والأشرطة والأزرار في الصفحة معاً، وكذلك اللون الفاتح والإطارات والروابط. ألوان الوضع الليلي تُشتق تلقائياً.</ar>
+    <text>Each page has its own colours: the main colour changes every header, bar and button of the page together, and so do the light tint, the frames and the links. Dark mode colours are made automatically.</text>
+  </phrase>
+  <phrase>
+    <ar>أقسام المظاهر</ar>
+    <text>Appearance sections</text>
+  </phrase>
+  <phrase>
+    <ar>الأقسام</ar>
+    <text>Forums</text>
+  </phrase>
+  <phrase>
+    <ar>صفحات الشريط السفلي</ar>
+    <text>Bottom dock pages</text>
+  </phrase>
+  <phrase>
+    <ar>تطبيق ألوان هذه الصفحة على كل الصفحات</ar>
+    <text>Use these page colours on every page</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان الصفحة</ar>
+    <text>Page colours</text>
+  </phrase>
+  <phrase>
+    <ar>عناصر محددة</ar>
+    <text>Specific parts</text>
+  </phrase>
+  <phrase>
+    <ar>اللون الأساسي يشمل ترويسات الجداول وشريط عنوان الموضوع وأزرار «كتابة موضوع جديد» و«آخر الصفحة» وشرائط الصفحات، بنفس درجاتها وتدرجاتها.</ar>
+    <text>The main colour covers the table headers, the topic title bar, the "new topic" and "last page" buttons and the page bars, keeping their shades and gradients.</text>
+  </phrase>
+  <phrase>
+    <ar>نُسخت ألوان هذه الصفحة لكل الصفحات، اضغط حفظ لتطبيقها</ar>
+    <text>These page colours were copied to every page; press save to apply them</text>
+  </phrase>
+  <phrase>
+    <ar>يوجد رمز لون غير صحيح، اكتبه بالشكل #1a2b3c</ar>
+    <text>A colour code is not valid; write it like #1a2b3c</text>
+  </phrase>
+  <phrase>
+    <ar>اللون الأساسي (الترويسات والأشرطة والأزرار)</ar>
+    <text>Main colour (headers, bars and buttons)</text>
+  </phrase>
+  <phrase>
+    <ar>اللون الفاتح (الكبسولات والأسطر المثبتة والخلفيات السماوية)</ar>
+    <text>Light tint (capsules, pinned rows and sky backgrounds)</text>
+  </phrase>
+  <phrase>
+    <ar>الإطارات والفواصل المنقطة</ar>
+    <text>Frames and dotted dividers</text>
+  </phrase>
+  <phrase>
+    <ar>النصوص والروابط الزرقاء</ar>
+    <text>Blue text and links</text>
+  </phrase>
+  <phrase>
+    <ar>خلفية أسطر المواضيع العادية</ar>
+    <text>Normal topic rows background</text>
+  </phrase>
+  <phrase>
+    <ar>خط أسماء الأعضاء</ar>
+    <text>Member names font</text>
+  </phrase>
+  <phrase>
+    <ar>خط أسماء الكتّاب</ar>
+    <text>Author names font</text>
+  </phrase>
+  <phrase>
+    <ar>لون اسم المنتدى عند مرور الماوس</ar>
+    <text>Forum name colour on mouse over</text>
+  </phrase>
+  <phrase>
+    <ar>الشريط السفلي (كل الصفحات)</ar>
+    <text>Bottom dock (every page)</text>
+  </phrase>
+  <phrase>
+    <ar>المنتديات الفرعية:</ar>
+    <text>Subforums:</text>
+  </phrase>
+  <phrase>
+    <ar>المنتديات الفرعية</ar>
+    <text>Subforums</text>
+  </phrase>
+  <phrase>
+    <ar>منتدى فرعي</ar>
+    <text>Subforum</text>
+  </phrase>
+  <phrase>
+    <ar>المنتدى الأب (لجعله منتدى فرعياً):</ar>
+    <text>Parent forum (to make it a subforum):</text>
+  </phrase>
+  <phrase>
+    <ar>— منتدى رئيسي (ليس فرعياً) —</ar>
+    <text>— A main forum (not a subforum) —</text>
+  </phrase>
+  <phrase>
+    <ar>هذا المنتدى له منتديات فرعية، فيبقى منتدى رئيسياً (مستوى واحد فقط).</ar>
+    <text>This forum has subforums, so it stays a main forum (one level only).</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن أن يكون المنتدى فرعياً من نفسه</ar>
+    <text>A forum cannot be its own subforum</text>
+  </phrase>
+  <phrase>
+    <ar>هذا المنتدى له منتديات فرعية، فلا يمكن أن يكون فرعياً (مستوى واحد فقط)</ar>
+    <text>This forum has subforums, so it cannot be a subforum (one level only)</text>
+  </phrase>
+  <phrase>
+    <ar>المنتدى الأب يجب أن يكون في نفس القسم الرئيسي</ar>
+    <text>The parent forum must be in the same main category</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن اختيار منتدى فرعي كمنتدى أب (مستوى واحد فقط)</ar>
+    <text>A subforum cannot be a parent forum (one level only)</text>
+  </phrase>
+  <phrase>
+    <ar>عضويات تنتظر التفعيل بالبريد الإلكتروني:</ar>
+    <text>Memberships waiting for email activation:</text>
+  </phrase>
+  <phrase>
+    <ar>عرضها ←</ar>
+    <text>Show them ←</text>
+  </phrase>
+  <phrase>
+    <ar>عضويات تنتظر التفعيل</ar>
+    <text>Memberships waiting for activation</text>
+  </phrase>
+  <phrase>
+    <ar>تعرض الآن العضويات التي تنتظر التفعيل فقط.</ar>
+    <text>Only the memberships waiting for activation are shown now.</text>
+  </phrase>
+  <phrase>
+    <ar>عرض كل الأعضاء ✕</ar>
+    <text>Show all members ✕</text>
+  </phrase>
+  <phrase>
+    <ar>حجم العرض:</ar>
+    <text>Page size:</text>
+  </phrase>
+  <phrase>
+    <ar>تكبير وتصغير صفحات المنتدى</ar>
+    <text>Make the forum pages larger or smaller</text>
+  </phrase>
+  <phrase>
+    <ar>تصغير العرض</ar>
+    <text>Smaller</text>
+  </phrase>
+  <phrase>
+    <ar>تكبير العرض</ar>
+    <text>Larger</text>
+  </phrase>
+  <phrase>
+    <ar>الحجم الأصلي</ar>
+    <text>Original size</text>
+  </phrase>
+  <phrase>
+    <ar>تثبيت القائمة</ar>
+    <text>Pin the menu</text>
+  </phrase>
+  <phrase>
+    <ar>إلغاء تثبيت القائمة</ar>
+    <text>Unpin the menu</text>
+  </phrase>
+  <phrase>
+    <ar>المنطقة</ar>
+    <text>Region</text>
+  </phrase>
+  <phrase>
+    <ar>المهنة</ar>
+    <text>Occupation</text>
+  </phrase>
+  <phrase>
+    <ar>العمر</ar>
+    <text>Age</text>
+  </phrase>
+  <phrase>
+    <ar>أدخل المنطقة</ar>
+    <text>Enter your region</text>
+  </phrase>
+  <phrase>
+    <ar>أدخل المهنة</ar>
+    <text>Enter your occupation</text>
+  </phrase>
+  <phrase>
+    <ar>التسجيل مغلق حالياً</ar>
+    <text>Registration is closed</text>
+  </phrase>
+  <phrase>
+    <ar>عذراً، تسجيل العضويات الجديدة متوقف حالياً بقرار من إدارة المنتديات.</ar>
+    <text>Sorry, new registrations are stopped for now by the forum management.</text>
+  </phrase>
 </language>
