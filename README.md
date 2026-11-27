@@ -71,6 +71,7 @@ ForumREXAR is written in Go and ships as a single Docker image. Posts are stored
 
 ### Customisation
 - **Appearance tab:** change the colours of every page and upload your own font, with dark-mode colours made automatically.
+- **Ready-made styles:** apply a colour style in one click, or export your colours as a small XML file and share it; the plugins section has a "Colour styles" category.
 - **Ranks tab:** rename the staff ranks and member levels, and change their colours, post thresholds and stars.
 - **Custom profile fields** (text or number), shown to visitors or to members only.
 

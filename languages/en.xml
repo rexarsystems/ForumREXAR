@@ -15008,4 +15008,272 @@
     <ar>عذراً، تسجيل العضويات الجديدة متوقف حالياً بقرار من إدارة المنتديات.</ar>
     <text>Sorry, new registrations are stopped for now by the forum management.</text>
   </phrase>
+  <phrase>
+    <ar>ستايلات جاهزة</ar>
+    <text>Ready-made styles</text>
+  </phrase>
+  <phrase>
+    <ar>↩ استرجاع الألوان السابقة</ar>
+    <text>↩ Restore previous colours</text>
+  </phrase>
+  <phrase>
+    <ar>📥 استيراد ستايل (XML)</ar>
+    <text>📥 Import a style (XML)</text>
+  </phrase>
+  <phrase>
+    <ar>📤 تصدير ألوان منتداي</ar>
+    <text>📤 Export my forum colours</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل ملف XML فيه ألوان وأسماء خطوط فقط، بدون أي أكواد. عند تطبيقه تُحفظ ألوانك الحالية، ويمكنك الرجوع إليها بزر «استرجاع الألوان السابقة».</ar>
+    <text>A style is an XML file with colours and font names only, no code. When you apply one, your current colours are kept and you can go back to them with «Restore previous colours».</text>
+  </phrase>
+  <phrase>
+    <ar>عند مرور الماوس</ar>
+    <text>On mouse over</text>
+  </phrase>
+  <phrase>
+    <ar>تطبيق الستايل</ar>
+    <text>Apply style</text>
+  </phrase>
+  <phrase>
+    <ar>خط الترويسات:</ar>
+    <text>Header font:</text>
+  </phrase>
+  <phrase>
+    <ar>تطبيق ستايل:</ar>
+    <text>Apply style:</text>
+  </phrase>
+  <phrase>
+    <ar>ستُحفظ ألوانك الحالية، ويمكنك الرجوع إليها بزر «استرجاع الألوان السابقة».</ar>
+    <text>Your current colours will be kept; you can go back to them with «Restore previous colours».</text>
+  </phrase>
+  <phrase>
+    <ar>اسم الستايل في الملف:</ar>
+    <text>Style name in the file:</text>
+  </phrase>
+  <phrase>
+    <ar>ستايل منتداي</ar>
+    <text>My forum style</text>
+  </phrase>
+  <phrase>
+    <ar>صنعه:</ar>
+    <text>Made by:</text>
+  </phrase>
+  <phrase>
+    <ar>عدد الألوان والخطوط:</ar>
+    <text>Colours and fonts:</text>
+  </phrase>
+  <phrase>
+    <ar>تم تجاهل عناصر غير صالحة:</ar>
+    <text>Invalid entries ignored:</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان اليوم الوطني</ar>
+    <text>National Day colours</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان النمر</ar>
+    <text>Tiger colours</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان الطبيعة</ar>
+    <text>Nature colours</text>
+  </phrase>
+  <phrase>
+    <ar>أخضر الراية مع لمسات ذهبية، وخط ريم كوفي لترويسات الأقسام.</ar>
+    <text>Flag green with golden touches, and the Reem Kufi font for section headers.</text>
+  </phrase>
+  <phrase>
+    <ar>برتقالي النمر مع البني الداكن، ألوان دافئة وجريئة وخط المسيري لترويسات الأقسام.</ar>
+    <text>Tiger orange with dark brown: warm, bold colours, and the El Messiri font for section headers.</text>
+  </phrase>
+  <phrase>
+    <ar>أخضر الزيتون وبني الخشب ولون الغروب، هادئة ومريحة للعين.</ar>
+    <text>Olive green, wood brown and sunset orange: calm and easy on the eyes.</text>
+  </phrase>
+  <phrase>
+    <ar>تم استرجاع الألوان السابقة</ar>
+    <text>The previous colours are back</text>
+  </phrase>
+  <phrase>
+    <ar>لا توجد ألوان سابقة محفوظة.</ar>
+    <text>No previous colours are kept.</text>
+  </phrase>
+  <phrase>
+    <ar>الرجاء اختيار ملف ستايل بصيغة XML لا يزيد عن 64 كيلوبايت</ar>
+    <text>Please choose an XML style file of no more than 64 KB</text>
+  </phrase>
+  <phrase>
+    <ar>ملف الستايل فارغ أو أكبر من 64 كيلوبايت.</ar>
+    <text>The style file is empty or larger than 64 KB.</text>
+  </phrase>
+  <phrase>
+    <ar>ملف الستايل غير صالح.</ar>
+    <text>The style file is not valid.</text>
+  </phrase>
+  <phrase>
+    <ar>الملف ليس ستايلاً بصيغة ريكسار (rexar-theme).</ar>
+    <text>The file is not a ForumREXAR style (rexar-theme).</text>
+  </phrase>
+  <phrase>
+    <ar>لا يحتوي ملف الستايل على أي لون أو خط صالح.</ar>
+    <text>The style file has no valid colour or font.</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل الأصلي للمنتدى</ar>
+    <text>The forum's original style</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان ريكسار الرسمية وخطوطها كما جاءت مع المنتدى (أزرق ستار تايمز).</ar>
+    <text>ForumREXAR's official colours and fonts, as they came with the forum (StarTimes blue).</text>
+  </phrase>
+  <phrase>
+    <ar>مطبّق حالياً</ar>
+    <text>Applied now</text>
+  </phrase>
+  <phrase>
+    <ar>الرجوع للستايل الأصلي</ar>
+    <text>Back to the original style</text>
+  </phrase>
+  <phrase>
+    <ar>استرجاع الستايلات الرسمية المحذوفة</ar>
+    <text>Bring back deleted official styles</text>
+  </phrase>
+  <phrase>
+    <ar>إضافة للستايلات</ar>
+    <text>Add to styles</text>
+  </phrase>
+  <phrase>
+    <ar>إضافة وتطبيق</ar>
+    <text>Add and apply</text>
+  </phrase>
+  <phrase>
+    <ar>حذف الستايل</ar>
+    <text>Delete style</text>
+  </phrase>
+  <phrase>
+    <ar>حذف الستايل:</ar>
+    <text>Delete style:</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان منتداك الحالية لن تتغير.</ar>
+    <text>Your forum's current colours will not change.</text>
+  </phrase>
+  <phrase>
+    <ar>هذا الستايل من الستايلات الرسمية، وهو الآن في القائمة</ar>
+    <text>This is one of the official styles, and it is now in the list</text>
+  </phrase>
+  <phrase>
+    <ar>تمت إضافة الستايل وتطبيقه على المنتدى</ar>
+    <text>The style was added and applied to the forum</text>
+  </phrase>
+  <phrase>
+    <ar>تمت إضافة الستايل إلى قائمة الستايلات</ar>
+    <text>The style was added to the styles list</text>
+  </phrase>
+  <phrase>
+    <ar>تم حذف الستايل</ar>
+    <text>The style was deleted</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن حذف هذا الستايل</ar>
+    <text>This style cannot be deleted</text>
+  </phrase>
+  <phrase>
+    <ar>رجعت الستايلات الرسمية المحذوفة</ar>
+    <text>The deleted official styles are back</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل غير موجود.</ar>
+    <text>The style does not exist.</text>
+  </phrase>
+  <phrase>
+    <ar>هذا الستايل موجود مسبقاً في قائمة الستايلات.</ar>
+    <text>This style is already in the styles list.</text>
+  </phrase>
+  <phrase>
+    <ar>وصلت للحد الأقصى (10 ستايلات)، احذف ستايلاً أولاً.</ar>
+    <text>You reached the limit (10 styles); delete a style first.</text>
+  </phrase>
+  <phrase>
+    <ar>هذا الستايل من الستايلات الرسمية، وتم تطبيقه</ar>
+    <text>This is one of the official styles, and it was applied</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل موجود مسبقاً في القائمة، وتم تطبيقه</ar>
+    <text>The style is already in the list, and it was applied</text>
+  </phrase>
+  <phrase>
+    <ar>تتسع القائمة لـ 10 ستايلات.</ar>
+    <text>The list holds 10 styles.</text>
+  </phrase>
+  <phrase>
+    <ar>ستايل ألوان</ar>
+    <text>Colour style</text>
+  </phrase>
+  <phrase>
+    <ar>ستايلات الألوان</ar>
+    <text>Colour styles</text>
+  </phrase>
+  <phrase>
+    <ar>نشر إضافة جديدة أو ملف ترجمة أو ستايل</ar>
+    <text>Publish a new plugin, translation or style</text>
+  </phrase>
+  <phrase>
+    <ar>لنشر ستايل: من لوحة التحكم افتح «المظاهر» واختر «تصدير ألوان منتداي»، ثم اكتب في الملف وصف الستايل ورقم إصداره وارفعه هنا. تُعرض ألوانه تلقائياً من الملف.</ar>
+    <text>To publish a style: in the control panel open «Appearance» and choose «Export my forum colours», then write the style's description and version in the file and upload it here. Its colours are shown automatically from the file.</text>
+  </phrase>
+  <phrase>
+    <ar>ملف الإضافة أو الترجمة أو الستايل (XML: الإضافة حتى 256KB، الترجمة حتى 4MB، الستايل حتى 64KB)</ar>
+    <text>Plugin, translation or style file (XML: plugin up to 256KB, translation up to 4MB, style up to 64KB)</text>
+  </phrase>
+  <phrase>
+    <ar>طريقة التركيب: نزّل الملف، ثم من لوحة التحكم افتح «المظاهر» واختر «استيراد ستايل (XML)» وارفعه، وستظهر لك معاينته قبل التطبيق.</ar>
+    <text>How to install: download the file, then in the control panel open «Appearance», choose «Import a style (XML)» and upload it; you will see its preview before applying it.</text>
+  </phrase>
+  <phrase>
+    <ar>تم استلام الستايل وهو بانتظار المراجعة</ar>
+    <text>The style was received and is waiting for review</text>
+  </phrase>
+  <phrase>
+    <ar>الرجاء اختيار ملف الإضافة أو الترجمة أو الستايل</ar>
+    <text>Please choose a plugin, translation or style file</text>
+  </phrase>
+  <phrase>
+    <ar>ملف الستايل يحتوي على عناصر غير صالحة، صدّره من «المظاهر» في لوحة التحكم</ar>
+    <text>The style file has invalid entries; export it from «Appearance» in the control panel</text>
+  </phrase>
+  <phrase>
+    <ar>أضف اسم الستايل في &lt;name&gt;</ar>
+    <text>Add the style's name in &lt;name&gt;</text>
+  </phrase>
+  <phrase>
+    <ar>أضف اسمك في &lt;author&gt; داخل ملف الستايل</ar>
+    <text>Add your name in &lt;author&gt; in the style file</text>
+  </phrase>
+  <phrase>
+    <ar>رقم الإصدار في ملف الستايل يجب أن يكون بالشكل 1.0 أو 1.0.0 داخل &lt;version&gt;</ar>
+    <text>The style's version must look like 1.0 or 1.0.0 in &lt;version&gt;</text>
+  </phrase>
+  <phrase>
+    <ar>ستايل ألوان للمنتدى</ar>
+    <text>A colour style for the forum</text>
+  </phrase>
+  <phrase>
+    <ar>لنشر ستايل: من لوحة التحكم افتح «المظاهر» واختر «تصدير ألوان منتداي»، ثم اكتب في الملف وصف الستايل وارفعه هنا. تُعرض ألوانه تلقائياً من الملف.</ar>
+    <text>To publish a style: in the control panel open «Appearance» and choose «Export my forum colours», then write the style's description in the file and upload it here. Its colours are shown automatically from the file.</text>
+  </phrase>
+  <phrase>
+    <ar>هذا الملف هو الستايل الأصلي للمنتدى، وتم تطبيقه</ar>
+    <text>This file is the forum's original style, and it was applied</text>
+  </phrase>
+  <phrase>
+    <ar>هذا الملف هو الستايل الأصلي للمنتدى، وهو موجود في القائمة</ar>
+    <text>This file is the forum's original style, which is already in the list</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل مطابق لألوان المنتدى الأصلية، غيّر لوناً واحداً على الأقل قبل نشره</ar>
+    <text>The style matches the forum's original colours; change at least one colour before publishing it</text>
+  </phrase>
 </language>
