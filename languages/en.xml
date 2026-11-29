@@ -15125,8 +15125,8 @@
     <text>The forum's original style</text>
   </phrase>
   <phrase>
-    <ar>ألوان ريكسار الرسمية وخطوطها كما جاءت مع المنتدى (أزرق ستار تايمز).</ar>
-    <text>ForumREXAR's official colours and fonts, as they came with the forum (StarTimes blue).</text>
+    <ar>ألوان ريكسار الرسمية وخطوطها كما جاءت مع المنتدى.</ar>
+    <text>ForumREXAR's official colours and fonts, as they came with the forum.</text>
   </phrase>
   <phrase>
     <ar>مطبّق حالياً</ar>
@@ -15275,5 +15275,85 @@
   <phrase>
     <ar>الستايل مطابق لألوان المنتدى الأصلية، غيّر لوناً واحداً على الأقل قبل نشره</ar>
     <text>The style matches the forum's original colours; change at least one colour before publishing it</text>
+  </phrase>
+  <phrase>
+    <ar>نقل موضوع:</ar>
+    <text>Topic moved:</text>
+  </phrase>
+  <phrase>
+    <ar>سعادة مشرفي منتدى</ar>
+    <text>Dear moderators of the forum</text>
+  </phrase>
+  <phrase>
+    <ar>نحيطكم بأنه تم نقل الموضوع:</ar>
+    <text>we inform you that the topic:</text>
+  </phrase>
+  <phrase>
+    <ar>وذلك حسب الاختصاص، شكراً لتعاونكم</ar>
+    <text>was moved to your forum as it belongs there. Thank you for your cooperation.</text>
+  </phrase>
+  <phrase>
+    <ar>إشراف منتدى</ar>
+    <text>Supervision of the forum</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل:</ar>
+    <text>Style:</text>
+  </phrase>
+  <phrase>
+    <ar>ستايل الألوان</ar>
+    <text>Colour style</text>
+  </phrase>
+  <phrase>
+    <ar>ألوان المنتدى</ar>
+    <text>The forum's colours</text>
+  </phrase>
+  <phrase>
+    <ar>اختيار الستايل غير متاح حالياً</ar>
+    <text>Choosing a style is not available now</text>
+  </phrase>
+  <phrase>
+    <ar>الستايل غير موجود</ar>
+    <text>The style was not found</text>
+  </phrase>
+  <phrase>
+    <ar>لم يعد بإمكان الأعضاء اختيار الستايل</ar>
+    <text>Members can no longer choose a style</text>
+  </phrase>
+  <phrase>
+    <ar>أصبح بإمكان الأعضاء اختيار الستايل من القائمة الجانبية</ar>
+    <text>Members can now choose a style from the side menu</text>
+  </phrase>
+  <phrase>
+    <ar>السماح للأعضاء باختيار الستايل من القائمة الجانبية</ar>
+    <text>Let members choose a style from the side menu</text>
+  </phrase>
+  <phrase>
+    <ar>(تظهر لهم ستايلات هذه القائمة، ويرى الزوار ستايل المنتدى دائماً)</ar>
+    <text>(they see the styles of this list; visitors always see the forum's style)</text>
+  </phrase>
+  <phrase>
+    <ar>خيارات المشاركة</ar>
+    <text>Post options</text>
+  </phrase>
+  <phrase>
+    <ar>خيارات الأعضاء</ar>
+    <text>Member options</text>
+  </phrase>
+  <phrase>
+    <ar>الأيقونات في هذا المتصفح:</ar>
+    <text>Icons in this browser:</text>
+  </phrase>
+  <phrase>
+    <ar>كل الأيقونات</ar>
+    <text>All icons</text>
+  </phrase>
+  <phrase>
+    <ar>الأيقونات الأساسية</ar>
+    <text>Basic icons</text>
+  </phrase>
+  <phrase>
+    <ar>زر الخيارات فقط</ar>
+    <text>Options button only</text>
   </phrase>
 </language>
