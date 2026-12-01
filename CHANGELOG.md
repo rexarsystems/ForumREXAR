@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4 — in development
+
+- **Topic preview, as on StarTimes:** the new topic page has a Preview button between Cancel and Publish, in its own colours whatever the style. It opens "Post preview": the topic exactly as it will look once sent (title, author card, fonts, link cards, and the pinned, locked or hidden look when chosen), with a Computer / Phone switch. The window follows the member's style, and nothing is saved until the topic is published.
+- **Publish a topic hidden:** the forum's staff (its moderators, the category supervisor and deputy, the director and deputy) can tick "Hide the topic" beside pin and lock on the new topic page.
+- **Fixes:** the Publish button lost its rocket; in every style, the profile's moderation tool buttons keep white text under the mouse, and an open editor toolbar button (such as the font size menu) keeps its white icon.
+
 ## 2.3 — stable release (November 2026)
 
 The third release. Every new option starts off, so a forum looks the same after the update until the director turns things on. Docker tags: `latest`, `v2.3.0`, `2.3.0` and `2.3`.
