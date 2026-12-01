@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4 — in development
+
+- **Hidden browsing for the director and deputy:** the "Your browsing in the forums" option of the member data page now works, for the forum director and the deputy only. Hidden, they appear in no online list for anyone: not in "Online now", the online members page, the online counter or the peak record, and no online dot shows by their posts. An eye button in the side menu's member card switches it at once (open eye: visible; crossed eye: hidden) and stays in step with the option.
+- **Fixes:** the browsing option is locked on "visible" for every other member; the private messages option is locked on "members can send you private messages" until it is enabled in a later version.
+
 ## 2.3 — stable release (November 2026)
 
 The third release. Every new option starts off, so a forum looks the same after the update until the director turns things on. Docker tags: `latest`, `v2.3.0`, `2.3.0` and `2.3`.
