@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5 — in development
+
+- **Preview when editing a topic:** the topic edit screen now has the same Preview button and window as the new topic page. It shows the topic with its own author, date and state, with only the edited title and text changed, and is open to the topic author and the forum staff.
+- **Fixes:** in every colour style, the member name pill at the top of a quote turns dark with white text under the mouse (it turned light with white text, hard to read); the "Forum statistics" label uses the same plain font as "Refresh" and "Sort" beside it.
+
 ## 2.4 (December 2026)
 
 An update of five features. The month statistics start off until the director turns them on. Docker tags: `latest`, `v2.4.0`, `2.4.0` and `2.4`.
