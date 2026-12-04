@@ -1,6 +1,8 @@
 # Changelog
 
-## 2.4 — in development
+## 2.4 (December 2026)
+
+An update of five features. The month statistics start off until the director turns them on. Docker tags: `latest`, `v2.4.0`, `2.4.0` and `2.4`.
 
 - **Topic preview, as on StarTimes:** the new topic page has a Preview button between Cancel and Publish, in its own colours whatever the style. It opens "Post preview": the topic exactly as it will look once sent (title, author card, fonts, link cards, and the pinned, locked or hidden look when chosen), with a Computer / Phone switch. The window follows the member's style, and nothing is saved until the topic is published.
 - **Publish a topic hidden:** the forum's staff (its moderators, the category supervisor and deputy, the director and deputy) can tick "Hide the topic" beside pin and lock on the new topic page.

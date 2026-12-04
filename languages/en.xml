@@ -7217,6 +7217,14 @@
     <text>Log out</text>
   </phrase>
   <phrase>
+    <ar>المزيد</ar>
+    <text>More</text>
+  </phrase>
+  <phrase>
+    <ar>خروج</ar>
+    <text>Log out</text>
+  </phrase>
+  <phrase>
     <ar>خصائص الموضوع</ar>
     <text>Topic properties</text>
   </phrase>
@@ -15355,5 +15363,389 @@
   <phrase>
     <ar>زر الخيارات فقط</ar>
     <text>Options button only</text>
+  </phrase>
+  <phrase>
+    <ar>(يتبع ستايل المنتدى)</ar>
+    <text>(follows the forum's style)</text>
+  </phrase>
+  <phrase>
+    <ar>التصفح المخفي متاح لمدير المنتديات ونائبه فقط</ar>
+    <text>Hidden browsing is for the forum director and deputy only</text>
+  </phrase>
+  <phrase>
+    <ar>سيتم تفعيل هذه الميزة في إصدارات متقدمة</ar>
+    <text>This feature will be enabled in a later version</text>
+  </phrase>
+  <phrase>
+    <ar>حذف هذه النسخة من السيرفر</ar>
+    <text>Delete this backup from the server</text>
+  </phrase>
+  <phrase>
+    <ar>🗑️ حذف نسخة احتياطية</ar>
+    <text>🗑️ Delete a backup</text>
+  </phrase>
+  <phrase>
+    <ar>سيتم حذف هذه النسخة من السيرفر نهائياً ولا يمكن استرجاعها:</ar>
+    <text>This backup will be deleted from the server for good and cannot be brought back:</text>
+  </phrase>
+  <phrase>
+    <ar>للتأكيد اكتب:</ar>
+    <text>To confirm, type:</text>
+  </phrase>
+  <phrase>
+    <ar>تأكيد الحذف</ar>
+    <text>Confirm delete</text>
+  </phrase>
+  <phrase>
+    <ar>حذف النسخة</ar>
+    <text>Delete backup</text>
+  </phrase>
+  <phrase>
+    <ar>تعذر حذف النسخة</ar>
+    <text>Could not delete the backup</text>
+  </phrase>
+  <phrase>
+    <ar>الرجاء كتابة عبارة التأكيد كما هي</ar>
+    <text>Please type the confirmation words exactly</text>
+  </phrase>
+  <phrase>
+    <ar>تم حذف النسخة الاحتياطية من السيرفر</ar>
+    <text>The backup was deleted from the server</text>
+  </phrase>
+  <phrase>
+    <ar>ملف النسخة غير موجود</ar>
+    <text>The backup file does not exist</text>
+  </phrase>
+  <phrase>
+    <ar>تعذر حذف ملف النسخة: %w</ar>
+    <text>Could not delete the backup file: %w</text>
+  </phrase>
+  <phrase>
+    <ar>👁️‍🗨️ إخفاء الموضوع</ar>
+    <text>👁️‍🗨️ Hide the topic</text>
+  </phrase>
+  <phrase>
+    <ar>نشر الموضوع الآن</ar>
+    <text>Publish the topic now</text>
+  </phrase>
+  <phrase>
+    <ar>سطح المكتب</ar>
+    <text>Computer</text>
+  </phrase>
+  <phrase>
+    <ar>الجوال</ar>
+    <text>Phone</text>
+  </phrase>
+  <phrase>
+    <ar>ستظهر المشاركة هكذا بعد الإرسال.</ar>
+    <text>The post will look like this once sent.</text>
+  </phrase>
+  <phrase>
+    <ar>جاري تجهيز المعاينة...</ar>
+    <text>Preparing the preview...</text>
+  </phrase>
+  <phrase>
+    <ar>تعذر تجهيز المعاينة</ar>
+    <text>Could not prepare the preview</text>
+  </phrase>
+  <phrase>
+    <ar>اكتب عنوان الموضوع أو محتواه أولاً لمعاينته</ar>
+    <text>Write the topic title or text first to preview it</text>
+  </phrase>
+  <phrase>
+    <ar>🟡 وضع الصيانة (قراءة فقط)</ar>
+    <text>🟡 Maintenance (read only)</text>
+  </phrase>
+  <phrase>
+    <ar>نص شريط الصيانة:</ar>
+    <text>Maintenance bar text:</text>
+  </phrase>
+  <phrase>
+    <ar>مدة الصيانة:</ar>
+    <text>Maintenance length:</text>
+  </phrase>
+  <phrase>
+    <ar>15 دقيقة</ar>
+    <text>15 minutes</text>
+  </phrase>
+  <phrase>
+    <ar>30 دقيقة</ar>
+    <text>30 minutes</text>
+  </phrase>
+  <phrase>
+    <ar>ساعة</ar>
+    <text>One hour</text>
+  </phrase>
+  <phrase>
+    <ar>ساعتان</ar>
+    <text>Two hours</text>
+  </phrase>
+  <phrase>
+    <ar>حتى أوقفها بنفسي</ar>
+    <text>Until I stop it</text>
+  </phrase>
+  <phrase>
+    <ar>يبقى المنتدى مقروءاً للجميع ولمحركات البحث كالمعتاد، ويظهر شريط أصفر أسفل الهيدر، ولا يستطيع الكتابة أو تنفيذ أي إجراء إلا مدير المنتديات ونائبه. ويعود المنتدى للعمل تلقائياً بعد انتهاء المدة.</ar>
+    <text>The forum stays readable for everyone and for search engines as usual, a yellow bar shows under the header, and only the forum director and the deputy can write or do anything. The forum comes back by itself when the time ends.</text>
+  </phrase>
+  <phrase>
+    <ar>ينتهي تلقائياً الساعة</ar>
+    <text>Ends by itself at</text>
+  </phrase>
+  <phrase>
+    <ar>المنتديات في وضع الصيانة الآن - سوف يستغرق عدة دقائق</ar>
+    <text>The forums are in maintenance now - it will take a few minutes</text>
+  </phrase>
+  <phrase>
+    <ar>المنتدى في وضع الصيانة حالياً، يمكنك التصفح فقط</ar>
+    <text>The forum is in maintenance right now, you can only browse</text>
+  </phrase>
+  <phrase>
+    <ar>المنتدى في وضع الصيانة</ar>
+    <text>The forum is in maintenance</text>
+  </phrase>
+  <phrase>
+    <ar>انتهت الصيانة، حدّث الصفحة</ar>
+    <text>Maintenance is over, refresh the page</text>
+  </phrase>
+  <phrase>
+    <ar>يعود المنتدى خلال</ar>
+    <text>The forum is back in</text>
+  </phrase>
+  <phrase>
+    <ar>أنت تتصفح كإدارة، والكتابة متاحة لك</ar>
+    <text>You browse as management, writing is open to you</text>
+  </phrase>
+  <phrase>
+    <ar>إيقاف وضع الصيانة</ar>
+    <text>Stop maintenance</text>
+  </phrase>
+  <phrase>
+    <ar>تم إيقاف وضع الصيانة</ar>
+    <text>Maintenance was stopped</text>
+  </phrase>
+  <phrase>
+    <ar>التسجيل متوقف مؤقتاً</ar>
+    <text>Registration is paused</text>
+  </phrase>
+  <phrase>
+    <ar>المنتدى في وضع الصيانة حالياً، ويعود التسجيل فور انتهائها.</ar>
+    <text>The forum is in maintenance right now; registration comes back as soon as it ends.</text>
+  </phrase>
+  <phrase>
+    <ar>إحصائية القسم</ar>
+    <text>Forum statistics</text>
+  </phrase>
+  <phrase>
+    <ar>أكثر الأعضاء والمواضيع نشاطاً في هذا القسم</ar>
+    <text>The most active members and topics of this forum</text>
+  </phrase>
+  <phrase>
+    <ar>الأكثر كتابة للمواضيع</ar>
+    <text>Most topics written</text>
+  </phrase>
+  <phrase>
+    <ar>الأكثر رداً</ar>
+    <text>Most replies</text>
+  </phrase>
+  <phrase>
+    <ar>المواضيع الأكثر ردوداً</ar>
+    <text>Most replied topics</text>
+  </phrase>
+  <phrase>
+    <ar>المواضيع الأكثر مشاهدة</ar>
+    <text>Most viewed topics</text>
+  </phrase>
+  <phrase>
+    <ar>لا توجد مشاركات بعد</ar>
+    <text>No posts yet</text>
+  </phrase>
+  <phrase>
+    <ar>تعذر تحميل الإحصائية</ar>
+    <text>Could not load the statistics</text>
+  </phrase>
+  <phrase>
+    <ar>أصدقاؤك</ar>
+    <text>Your friends</text>
+  </phrase>
+  <phrase>
+    <ar>طلبات صداقة جديدة:</ar>
+    <text>New friend requests:</text>
+  </phrase>
+  <phrase>
+    <ar>إضافة صديق</ar>
+    <text>Add friend</text>
+  </phrase>
+  <phrase>
+    <ar>طلب مرسل</ar>
+    <text>Request sent</text>
+  </phrase>
+  <phrase>
+    <ar>بانتظار الموافقة - اضغط للإلغاء</ar>
+    <text>Waiting for approval - click to cancel</text>
+  </phrase>
+  <phrase>
+    <ar>قبول</ar>
+    <text>Accept</text>
+  </phrase>
+  <phrase>
+    <ar>يريد إضافتك كصديق</ar>
+    <text>Wants to add you as a friend</text>
+  </phrase>
+  <phrase>
+    <ar>أصدقاء</ar>
+    <text>Friends</text>
+  </phrase>
+  <phrase>
+    <ar>أنتم أصدقاء</ar>
+    <text>You are friends</text>
+  </phrase>
+  <phrase>
+    <ar>لا يستقبل طلبات صداقة</ar>
+    <text>Does not take friend requests</text>
+  </phrase>
+  <phrase>
+    <ar>إلغاء طلب الصداقة؟</ar>
+    <text>Cancel the friend request?</text>
+  </phrase>
+  <phrase>
+    <ar>إزالة هذا العضو من أصدقائك؟</ar>
+    <text>Remove this member from your friends?</text>
+  </phrase>
+  <phrase>
+    <ar>طلبات الصداقة</ar>
+    <text>Friend requests</text>
+  </phrase>
+  <phrase>
+    <ar>لا يسمح للأعضاء بإرسال طلبات صداقة لك</ar>
+    <text>Members may not send you friend requests</text>
+  </phrase>
+  <phrase>
+    <ar>يمكن للأعضاء إرسال طلبات صداقة لك</ar>
+    <text>Members may send you friend requests</text>
+  </phrase>
+  <phrase>
+    <ar>تم إرسال طلب الصداقة</ar>
+    <text>Friend request sent</text>
+  </phrase>
+  <phrase>
+    <ar>أنتم أصدقاء الآن</ar>
+    <text>You are friends now</text>
+  </phrase>
+  <phrase>
+    <ar>تم إلغاء طلب الصداقة</ar>
+    <text>Friend request cancelled</text>
+  </phrase>
+  <phrase>
+    <ar>تم رفض طلب الصداقة</ar>
+    <text>Friend request declined</text>
+  </phrase>
+  <phrase>
+    <ar>تمت إزالة الصداقة</ar>
+    <text>Friend removed</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكنك إضافة نفسك كصديق</ar>
+    <text>You cannot add yourself as a friend</text>
+  </phrase>
+  <phrase>
+    <ar>عضويتك مقفلة</ar>
+    <text>Your membership is locked</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكن إضافة هذه العضوية</ar>
+    <text>This membership cannot be added</text>
+  </phrase>
+  <phrase>
+    <ar>هذا العضو لا يستقبل طلبات صداقة</ar>
+    <text>This member does not take friend requests</text>
+  </phrase>
+  <phrase>
+    <ar>لا يمكنك إرسال طلب صداقة لهذا العضو الآن، حاول لاحقاً</ar>
+    <text>You cannot send this member a friend request now, try later</text>
+  </phrase>
+  <phrase>
+    <ar>وصلت للحد الأقصى من الأصدقاء</ar>
+    <text>You reached the most friends allowed</text>
+  </phrase>
+  <phrase>
+    <ar>وصلت للحد الأقصى من طلبات الصداقة اليوم، حاول غداً</ar>
+    <text>You reached today's friend requests limit, try tomorrow</text>
+  </phrase>
+  <phrase>
+    <ar>مشاركات الأصدقاء</ar>
+    <text>Friends' posts</text>
+  </phrase>
+  <phrase>
+    <ar>مواضيع الأصدقاء</ar>
+    <text>Friends' topics</text>
+  </phrase>
+  <phrase>
+    <ar>ردود الأصدقاء</ar>
+    <text>Friends' replies</text>
+  </phrase>
+  <phrase>
+    <ar>أعجبهم</ar>
+    <text>They liked</text>
+  </phrase>
+  <phrase>
+    <ar>الأصدقاء والطلبات</ar>
+    <text>Friends and requests</text>
+  </phrase>
+  <phrase>
+    <ar>طلبات صداقة واردة</ar>
+    <text>Friend requests received</text>
+  </phrase>
+  <phrase>
+    <ar>لا توجد طلبات صداقة جديدة</ar>
+    <text>No new friend requests</text>
+  </phrase>
+  <phrase>
+    <ar>إزالة</ar>
+    <text>Remove</text>
+  </phrase>
+  <phrase>
+    <ar>لم تضف أي أصدقاء بعد، أضفهم من ملفاتهم الشخصية بزر «إضافة صديق».</ar>
+    <text>You have no friends yet; add them from their profiles with «Add friend».</text>
+  </phrase>
+  <phrase>
+    <ar>طلبات أرسلتها بانتظار الموافقة</ar>
+    <text>Your requests waiting for approval</text>
+  </phrase>
+  <phrase>
+    <ar>إلغاء الطلب</ar>
+    <text>Cancel request</text>
+  </phrase>
+  <phrase>
+    <ar>قائمة أصدقائك خاصة بك ولا يراها غيرك.</ar>
+    <text>Your friends list is private; nobody else sees it.</text>
+  </phrase>
+  <phrase>
+    <ar>لا توجد مشاركات لأصدقائك هنا بعد.</ar>
+    <text>Your friends have no posts here yet.</text>
+  </phrase>
+  <phrase>
+    <ar>صديق</ar>
+    <text>Friend</text>
+  </phrase>
+  <phrase>
+    <ar>إحصائية هذا الشهر الميلادي</ar>
+    <text>This calendar month's statistics</text>
+  </phrase>
+  <phrase>
+    <ar>لا توجد مشاركات هذا الشهر بعد</ar>
+    <text>No posts this month yet</text>
+  </phrase>
+  <phrase>
+    <ar>تفعيل ظهور إحصائية الشهر للأكثر كتابة للمواضيع والردود وغيرها في القسم</ar>
+    <text>Show the month's statistics (top topic writers, repliers and more) in forums</text>
+  </phrase>
+  <phrase>
+    <ar>ملاحظة: قائمة الإحصائية يتم تحديثها كل 24 ساعة.</ar>
+    <text>Note: the statistics list is updated every 24 hours.</text>
+  </phrase>
+  <phrase>
+    <ar>مشاركات جديدة لأصدقائك</ar>
+    <text>New posts from your friends</text>
   </phrase>
 </language>
