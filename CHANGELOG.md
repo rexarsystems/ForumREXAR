@@ -12,14 +12,6 @@ The release of the vBulletin and XenForo importers, with polls, topic tags and a
 - **Topic tags, as on StarTimes:** Forum staff add tags in Services (Tags tab, before Polls) by uploading a PNG image in the 160x100 shape (up to 150 KB), with a live preview beside the correct size; a tag can be for everyone or for the staff only, and open or locked. A new or changed tag waits until the forum supervisor, the deputy or a director approves it. When writing a topic, a "Tag" button beside the title opens "Choose a tag for the topic" with a search box, and the tag shows before the topic title in the forum list (computer and phone), inside the normal row height, with the same small space as StarTimes before the next icon. A tag icon at the end of the forum filter bar opens "Choose a tag to browse its topics": choosing a tag lists only its topics, with a small pill of the tag and × to show all topics again. The tag can be changed or removed later from the topic edit screen, by the topic writer or the forum staff.
 - **Reply limit per topic:** the topic properties window has "Replies": Automatic (the forum setting, 500 by default, changed in the settings) or 100, 250, 500, 750 or 1000. A topic that reaches its limit shows a notice in place of the reply box and takes no new replies, except from the director and the deputy.
 - **Setup wizard in English:** the first-run setup wizard now reads left to right when English is chosen (its steps, text and buttons were laid out right to left).
-- **Demo mode, for a public try-out forum:** a forum started with `REXAR_DEMO=1` becomes a demo:
-  - A bar under the header says changes are wiped every hour, with a countdown, one-click sign-in buttons as a member, a moderator or the director, and a link to the install guide.
-  - Writing, moderating, polls, tags, styles, chat and messages all work as usual.
-  - Password, email and name changes, registration, uploads, outgoing mail, the forum settings, members, backups, plugin installs, translations and importers are refused.
-  - The demo is never indexed by search engines.
-  - The interface language a visitor picks stays in their own browser.
-  - A ready set of files for running a demo beside a real forum on the same server comes with it: Docker Compose, an hourly reset script and an nginx example.
-  - Without the setting, a forum is not changed at all.
 
 ## 2.4 (December 2026)
 
