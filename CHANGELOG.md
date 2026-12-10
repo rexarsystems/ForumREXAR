@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.5 — stable release (December 2026)
+## 2.5 (December 2026)
 
 The release of the vBulletin and XenForo importers, with polls, topic tags and a reply limit per topic. The footer link now leads to forumrexar.com. Docker tags: `latest`, `v2.5.0`, `2.5.0` and `2.5`.
 
