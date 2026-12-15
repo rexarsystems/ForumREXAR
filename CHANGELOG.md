@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.1 (December 2026)
+
+A fix for forums in English and other languages. Docker tags: `latest`, `v2.6.1`, `2.6.1` and `2.6`.
+
+- **Text that stayed in Arabic:** the video upload window, the player messages, the saved draft bar and the activity hint in the hashtag list now show in the forum language. Arabic forums are not affected.
+
 ## 2.6 (December 2026)
 
 Five new features: hashtags, related topics, best answers, sharing topics, and videos in posts with a player made for ForumREXAR. Each one that a director may not want starts off or can be turned off. Docker tags: `latest`, `v2.6.0`, `2.6.0` and `2.6`.
