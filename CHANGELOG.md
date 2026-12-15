@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.2 (December 2026)
+
+Docker tags: `latest`, `v2.6.2`, `2.6.2` and `2.6`.
+
+- **Best answer in locked topics:** once a topic is locked, its author can no longer change or remove the best answer, and the button goes away for them. The forum staff can still change it, and unlocking the topic gives the author the button back.
+
 ## 2.6.1 (December 2026)
 
 A fix for forums in English and other languages. Docker tags: `latest`, `v2.6.1`, `2.6.1` and `2.6`.
