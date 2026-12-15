@@ -4,13 +4,26 @@
 [![Docker pulls](https://img.shields.io/docker/pulls/forumrexar/forumrexar)](https://hub.docker.com/r/forumrexar/forumrexar)
 [![Platforms](https://img.shields.io/badge/platforms-amd64%20%7C%20arm64-blue)](https://hub.docker.com/r/forumrexar/forumrexar/tags)
 
-**A self-hosted forum engine that brings back structured, classic forums — with the real-time feel of modern community apps.**
+**A self-hosted forum engine for classic, structured forums, with the live feel of today's community apps.**
 
-ForumREXAR is written in Go and ships as a single Docker image. Posts are stored in an embedded SQLite database, so there is no external database, cache server or search service to set up. It speaks many languages, flips its whole layout between right-to-left and left-to-right, and can be extended with safe, declarative XML plugins.
+ForumREXAR is written in Go and ships as a single Docker image. Members and posts are kept in an embedded SQLite database, so there is no external database, cache server or search service to set up. It speaks many languages, flips its whole layout between right-to-left and left-to-right, and can be extended with safe, declarative XML plugins.
 
-- **Community and live demo:** https://forum.rexar.net
-- **Website:** https://rexar.net
+- **Website:** https://forumrexar.com
+- **Live demo:** https://demo.forumrexar.com (sign in with one click as a member, a moderator or the forum director; the demo resets itself every hour)
+- **Guides:** installing, the staff, appearance, live chat, notifications, polls and tags, videos, importers and plugins, on [forumrexar.com](https://forumrexar.com/#guide)
+- **Community:** https://forum.rexar.net
 - **Docker image:** [`forumrexar/forumrexar`](https://hub.docker.com/r/forumrexar/forumrexar) (amd64 and arm64)
+
+## New in 2.6
+
+- **Videos in posts, with a player built from scratch for ForumREXAR:** upload from the editor, pick the cover from the video itself, and keep the files in the forum folder or in Cloudflare R2. [Guide](https://forumrexar.com/guide/videos.html)
+- **Hashtags:** `#word` in a post becomes a hashtag of that forum, with a filter for its topics and a page for the staff.
+- **Related topics:** the staff link up to 5 related topics, shown in a card under the first post.
+- **Best answers:** turned on forum by forum; solved topics get a mark and a filter in the forum list.
+- **Share a topic** on X, Facebook, WhatsApp and Telegram.
+- **Faster on large forums:** with a million posts, about 360 MB of memory instead of 2.2 GB, and a start in under 6 seconds instead of 21.
+
+Every change, version by version: [CHANGELOG.md](CHANGELOG.md).
 
 ## Screenshots
 
@@ -48,6 +61,11 @@ ForumREXAR is written in Go and ships as a single Docker image. Posts are stored
 - **Pin the side menu** beside the page on computers, and **page size A- A+** (70% to 150%) for comfortable reading.
 - A per-member choice between the classic forum list and a boxed layout of the forums.
 - Quick reply with a full rich-text editor, quotes, @mentions, likes and topic follow.
+- **Videos in posts** with the forum's own player: resume where you stopped, theatre mode, speeds, picture in picture, a small floating player while scrolling, and a view counter. Files stay in the forum folder or go to Cloudflare R2, so watching costs your server nothing.
+- **Hashtags** for each forum, **related topics**, and **best answers** that mark a topic as solved.
+- **Polls** and **topic tags** set up by the staff, with browsing by tag.
+- **Share a topic** on social networks, and a **preview** of a new topic before publishing it.
+- **Friends:** requests accepted by both sides, and a page with your friends' topics, replies and likes.
 - **Drafts:** what you type in a topic, reply, edit or private message is saved in your browser, and you are asked before leaving a page with unsent text.
 - **Dark mode:** a moon button in the member card turns the forum dark, on computers and phones, keeping the colours members chose in their posts readable. The choice is saved with the member's account.
 - Private messages with inbox, outbox and trash.
@@ -63,10 +81,12 @@ ForumREXAR is written in Go and ships as a single Docker image. Posts are stored
 
 ### Moderation
 - Directors, deputies, category supervisors, their deputies and forum moderators, each limited to the forums they are assigned to.
-- Pin, lock, hide, delete and restore topics and replies, with a trash for deleted items.
+- Pin, lock, hide, delete and restore topics and replies, with a trash for deleted items. Staff can also publish a topic hidden.
 - Moderation messages sent in the forum's name, member reports and a complaints box per forum.
 - Penalties with a history, and a full change history for every topic.
-- **New-member moderation:** a new member's first posts can wait for approval, with a live counter for the staff.
+- **New-member moderation:** a new member's first posts can wait for approval, with a live counter for the staff; waiting replies are listed on the forum page itself.
+- **Reply limit** per topic, and a monthly **forum statistics** list the director can turn on.
+- **Maintenance mode (read only):** everyone can still read the forum while writing is paused, for a set time or until the director turns it off.
 - **Optional email activation** of new memberships, and a switch to close registration.
 
 ### Customisation
@@ -78,17 +98,21 @@ ForumREXAR is written in Go and ships as a single Docker image. Posts are stored
 ### Languages and direction
 - Every page, email, chat message and notice can be translated.
 - The whole layout switches between **RTL** and **LTR** with the language.
-- Language packs are single **XML files**: export one from the control panel, translate it, and share it — it imports in one click.
+- Language packs are single **XML files**: export one from the control panel, translate it and share it; it imports in one click.
 - Visitors and members can pick their language when the director allows it.
 
+### Moving from another forum
+- Built-in importers move a forum from **vBulletin 3 or 4** or **XenForo 1 or 2** into a new ForumREXAR: members keep their numbers and can sign in with their old passwords. [Guide](https://forumrexar.com/guide/importers.html)
+
 ### Plugins
-- A plugin is one **XML file** — no JavaScript or Go code. You declare what it shows and where, and the forum validates it and renders it safely.
+- A plugin is one **XML file**, with no JavaScript or Go code. You declare what it shows and where, and the forum checks it and shows it safely.
 - Hooks across the home page, forums, topics and profiles, built-in data sources, settings forms and themes.
 - See [docs/plugins.md](docs/plugins.md) and the [examples](plugins/examples).
 
 ### Under the hood
 - Go backend, single binary, multi-architecture Docker image (amd64, arm64).
-- Posts in an embedded pure-Go SQLite database (WAL mode); no PostgreSQL, MySQL or Redis.
+- Members and posts in an embedded pure-Go SQLite database (WAL mode); no PostgreSQL, MySQL or Redis.
+- Built for large forums: pages read only the posts they show, so a forum with a million posts runs in about 360 MB of memory.
 - Hashed passwords, signed sessions, login rate limiting, a connection log and a login-attempts log for every member.
 - Built-in backups from the control panel.
 
@@ -154,8 +178,8 @@ Start with the five-minute example in [docs/plugins.md](docs/plugins.md), or ope
 
 ## License
 
-ForumREXAR is **free to use** on your own servers. The forum engine is **closed source** — this repository holds its documentation, installer, language packs and plugin examples.
+ForumREXAR is **free to use** on your own servers. The forum engine is **closed source**; this repository holds its documentation, installer, language packs and plugin examples.
 
 The language packs and plugin examples in this repository may be freely used, changed and shared.
 
-© 2026 rexar.net — all other rights reserved.
+© 2026 rexar.net. All other rights reserved.
