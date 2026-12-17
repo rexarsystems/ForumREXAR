@@ -1,5 +1,12 @@
 # Changelog
 
+## Next version
+
+Fixes made after 2.6.2, coming with the next release.
+
+- **Sub-forums on phones:** a forum's sub-forums now show on phones too, in a list above the topics, with their topics, replies and last reply.
+- **Video upload window under colour styles:** the second button in the window now keeps its own look instead of taking the first button's colour.
+
 ## 2.6.2 (December 2026)
 
 Docker tags: `latest`, `v2.6.2`, `2.6.2` and `2.6`.
