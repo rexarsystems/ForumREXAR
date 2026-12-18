@@ -5,6 +5,8 @@
 Changes made after 2.6.2, coming with the next release.
 
 - **A third home layout, List:** besides Normal and Boxes, members can now pick List from the display options. The forums keep their rows and a side column shows the latest 5 posts, the forum stats, who is online and any add-on boxes. The column is on the left in Arabic and on the right in English, and on phones it moves below the forums. To keep the rows readable, the supervisor, deputy and moderators columns are hidden in this layout.
+- **Followed forums:** members can follow up to 30 forums with the new Follow forum button beside New topic, or from the forum menu on the home page. A new bottom bar icon counts the new topics in these forums, and its page lists them grouped by forum, with buttons to refresh and to mark everything read, and a menu per forum to mark it read or unfollow it. Opening a topic takes it off the list. Only topics from the last 30 days are shown, and a member never sees their own topics there.
+- **Clearer bottom bar hints:** the followed topics icon now reads New replies in topics you follow.
 - **Default home layout:** the director chooses in Appearance (ready styles box) which home layout everyone sees: Normal, Boxes or List. Members and visitors who pick their own layout keep their choice. Normal stays the default.
 - **Sub-forums on phones:** a forum's sub-forums now show on phones too, in a list above the topics, with their topics, replies and last reply.
 - **Video upload window under colour styles:** the second button in the window now keeps its own look instead of taking the first button's colour.
