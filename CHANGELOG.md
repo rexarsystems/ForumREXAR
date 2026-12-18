@@ -10,6 +10,7 @@ Changes made after 2.6.2, coming with the next release.
 - **Default home layout:** the director chooses in Appearance (ready styles box) which home layout everyone sees: Normal, Boxes or List. Members and visitors who pick their own layout keep their choice. Normal stays the default.
 - **Sub-forums on phones:** a forum's sub-forums now show on phones too, in a list above the topics, with their topics, replies and last reply.
 - **Video upload window under colour styles:** the second button in the window now keeps its own look instead of taking the first button's colour.
+- **Member signatures:** the director turns them on from the Signatures button in the members tab (off by default) and sets the rules: number of characters and lines, links to other sites clickable or not, one picture uploaded to the forum, once per page or under every post, the profile box, and how many posts a member needs first (staff are exempt). Members write theirs in their details with a small editor and a live preview. The signature sits at the bottom of the post, folds behind a Show signature button on phones, and appears in the profile under the latest topics. A member can keep it off a new topic so it shows under their first reply instead, and can hide other members’ signatures. Links to the forum itself always work, outside pictures are not allowed, and an approved penalty that hides the profile also hides the signature.
 
 ## 2.6.2 (December 2026)
 
