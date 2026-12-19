@@ -19,6 +19,8 @@ Changes made after 2.6.2, coming with the next release.
 - **No penalties on staff members:** the penalty icon no longer appears on posts and messages of any staff member, and the forum refuses such requests. A moderator who breaks the rules loses the role instead.
 - **Showing hidden replies again:** any staff member can still hide a reply that breaks the rules in any forum, but only the staff of that forum can show it again.
 - **Pages in the staff lists:** the moderation services lists show 50 rows a page with previous and next buttons, and the review button opens the exact request. Medal pictures in the services pages get bigger under the mouse.
+- **Hide a member's posts penalty now works:** once approved, every post by the member in any forum shows a red line saying the member's posts were hidden for breaking the forum rules, instead of the text. Only the staff of that forum still see the text, under the line. The hidden text is also left out of search, quoted private messages and the page data search engines read.
+- **Who is waiting in Your tasks:** the row for posts waiting for approval now names the members who wrote them and shows how long the oldest has waited.
 
 ## 2.6.2 (December 2026)
 
