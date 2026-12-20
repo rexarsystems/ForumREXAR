@@ -1,5 +1,11 @@
 # Changelog
 
+## Next version
+
+Changes made after 2.7.2, coming with the next release.
+
+- **Reports in the supervision summary:** the numbers in the reports columns now open the forum complaints page, instead of an empty moderation page.
+
 ## 2.7.2 (December 2026)
 
 Docker tags: `latest`, `v2.7.2`, `2.7.2` and `2.7`.
