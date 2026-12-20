@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.7.2 (December 2026)
+
+Docker tags: `latest`, `v2.7.2`, `2.7.2` and `2.7`.
+
+- A small fix that does not change anything for forums already on 2.7.1.
+
 ## 2.7.1 (December 2026)
 
 Docker tags: `latest`, `v2.7.1`, `2.7.1` and `2.7`.
