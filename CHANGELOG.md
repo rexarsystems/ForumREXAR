@@ -1,5 +1,11 @@
 # Changelog
 
+## Next version
+
+Changes made after 2.7.4, coming with the next release.
+
+- **Backend:** more accurate visitor addresses behind a reverse proxy (Nginx, Traefik, Caddy), for the online list, the connection log and sign-in limits.
+
 ## 2.7.4 (December 2026)
 
 Docker tags: `latest`, `v2.7.4`, `2.7.4` and `2.7`.
