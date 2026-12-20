@@ -64,6 +64,24 @@ docker compose up -d
 
 Back up both folders. The control panel can also make a backup copy at any time.
 
+## Your own reverse proxy or Cloudflare
+
+The installer's Nginx already sends the forum the visitor's address. If you put the forum behind your own proxy instead, send the address the proxy received the request from:
+
+```nginx
+proxy_set_header X-Real-IP $remote_addr;
+proxy_set_header X-Forwarded-For $remote_addr;
+```
+
+If the domain also goes through Cloudflare (the orange cloud), tell Nginx to take the visitor's address from Cloudflare, but only for requests that really come from Cloudflare. Add the Cloudflare address ranges (published at cloudflare.com/ips) inside the `server` block:
+
+```nginx
+set_real_ip_from 173.245.48.0/20;   # one line for each Cloudflare range
+real_ip_header CF-Connecting-IP;
+```
+
+Without it, the online list, the connection log and the sign-in limits see Cloudflare's addresses instead of your visitors'.
+
 ## Updating
 
 ```bash
