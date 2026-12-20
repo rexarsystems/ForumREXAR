@@ -1,10 +1,11 @@
 # Changelog
 
-## Next version
+## 2.7.5 (December 2026)
 
-Changes made after 2.7.4, coming with the next release.
+Docker tags: `latest`, `v2.7.5`, `2.7.5` and `2.7`.
 
-- **Backend:** more accurate visitor addresses behind a reverse proxy (Nginx, Traefik, Caddy), for the online list, the connection log and sign-in limits.
+- **Backend:** more accurate visitor addresses behind a reverse proxy (Nginx, Traefik, Caddy), for the online list, the connection log and sign-in limits. The installation guide has a new part on running the forum behind your own proxy or Cloudflare.
+- **Profile:** the column lines in the latest topics table now follow the style colours.
 
 ## 2.7.4 (December 2026)
 
