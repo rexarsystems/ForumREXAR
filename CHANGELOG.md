@@ -1,8 +1,8 @@
 # Changelog
 
-## Next version
+## 2.7.4 (December 2026)
 
-Changes made after 2.7.3, coming with the next release.
+Docker tags: `latest`, `v2.7.4`, `2.7.4` and `2.7`.
 
 - **Signatures on phones:** the "Show signature" button now opens the signature under the post.
 
