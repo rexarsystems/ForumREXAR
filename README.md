@@ -14,14 +14,13 @@ ForumREXAR is written in Go and ships as a single Docker image. Members and post
 - **Community:** https://forum.rexar.net
 - **Docker image:** [`forumrexar/forumrexar`](https://hub.docker.com/r/forumrexar/forumrexar) (amd64 and arm64)
 
-## New in 2.6
+## New in 2.7
 
-- **Videos in posts, with a player built from scratch for ForumREXAR:** upload from the editor, pick the cover from the video itself, and keep the files in the forum folder or in Cloudflare R2. [Guide](https://forumrexar.com/guide/videos.html)
-- **Hashtags:** `#word` in a post becomes a hashtag of that forum, with a filter for its topics and a page for the staff.
-- **Related topics:** the staff link up to 5 related topics, shown in a card under the first post.
-- **Best answers:** turned on forum by forum; solved topics get a mark and a filter in the forum list.
-- **Share a topic** on X, Facebook, WhatsApp and Telegram.
-- **Faster on large forums:** with a million posts, about 360 MB of memory instead of 2.2 GB, and a start in under 6 seconds instead of 21.
+- **Your tasks, for the staff:** one page with every request waiting on your decision (penalties, medals, name changes, reports, forum mail, posts waiting for approval), the oldest first, with approve and reject right in the list. Late requests reach the director on their own.
+- **Sign in with Google and Microsoft:** visitors register with their account and members link theirs for one-click sign-in. No outside script is loaded in the forum pages.
+- **Member signatures:** turned on by the director, with limits on length, lines, links and pictures, and a live preview while writing.
+- **Followed forums:** follow up to 30 forums and find their new topics on one page, counted on a bottom bar icon.
+- **A third home layout, List:** the forums with a side column of the latest posts, stats and who is online. The director picks the layout everyone sees by default.
 
 Every change, version by version: [CHANGELOG.md](CHANGELOG.md).
 
