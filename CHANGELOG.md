@@ -1,8 +1,8 @@
 # Changelog
 
-## Next version
+## 2.7.1 (December 2026)
 
-Changes made after 2.7, coming with the next release.
+Docker tags: `latest`, `v2.7.1`, `2.7.1` and `2.7`.
 
 - **Reviewing a report from Your tasks:** the review button on a post report now opens the forum complaints page with the report, instead of an empty moderation page.
 
