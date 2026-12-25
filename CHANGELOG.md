@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.8.1 (December 2026)
+
+Docker tags: `latest`, `v2.8.1`, `2.8.1` and `2.8`.
+
+- **Supervision mail in English and other languages:** the forum supervision name in messages (From, To, the message bar and the mail lists), the default subject of a message to the supervision, and the reply prefix now show in the forum language instead of Arabic. Arabic forums are not affected.
+
 ## 2.8 (December 2026)
 
 Five new features: live replies inside the open topic, unread topics, a message to the forum supervision, an optional bot check, and a search engines pack. Docker tags: `latest`, `v2.8.0`, `2.8.0` and `2.8`.
