@@ -14,13 +14,13 @@ ForumREXAR is written in Go and ships as a single Docker image. Members and post
 - **Community:** https://forum.rexar.net
 - **Docker image:** [`forumrexar/forumrexar`](https://hub.docker.com/r/forumrexar/forumrexar) (amd64 and arm64)
 
-## New in 2.7
+## New in 2.8
 
-- **Your tasks, for the staff:** one page with every request waiting on your decision (penalties, medals, name changes, reports, forum mail, posts waiting for approval), the oldest first, with approve and reject right in the list. Late requests reach the director on their own.
-- **Sign in with Google and Microsoft:** visitors register with their account and members link theirs for one-click sign-in. No outside script is loaded in the forum pages.
-- **Member signatures:** turned on by the director, with limits on length, lines, links and pictures, and a live preview while writing.
-- **Followed forums:** follow up to 30 forums and find their new topics on one page, counted on a bottom bar icon.
-- **A third home layout, List:** the forums with a side column of the latest posts, stats and who is online. The director picks the layout everyone sees by default.
+- **Live replies inside the open topic:** a notice shows new replies while you read, and one click adds them under the last post without reloading. Any topic can be muted.
+- **Unread topics:** an orange dot marks topics with replies you have not read, and a click opens the first unread reply.
+- **Message to the supervision:** members write to a forum's staff from a button in the forum, and the staff answer as the forum supervision.
+- **Bot check (optional):** Cloudflare Turnstile on registration and password requests, and on sign-in after 3 wrong attempts.
+- **Search engines pack:** new topics sent to IndexNow engines within seconds, and an option to keep AI bots out through robots.txt.
 
 Every change, version by version: [CHANGELOG.md](CHANGELOG.md).
 

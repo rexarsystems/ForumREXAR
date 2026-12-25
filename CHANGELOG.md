@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.8 (December 2026)
+
+Five new features: live replies inside the open topic, unread topics, a message to the forum supervision, an optional bot check, and a search engines pack. Docker tags: `latest`, `v2.8.0`, `2.8.0` and `2.8`.
+
+- **Live replies inside the open topic, as on StarTimes:** while a member reads a topic and someone replies, a floating notice appears at once, without reloading the page: "There are new replies in this topic (N)" with the name of the last writer and a short tone. A dotted bar above the reply box says who replied. On the last page, a click adds the new replies in place under the last post; from an earlier page it opens the first reply the member has not read. A bell in the notice mutes a topic, and the choice is kept in the membership. Members only, never for the writer's own reply, and never for hidden or waiting replies.
+- **Unread topics:** an orange dot before a topic in the forum list, active topics and your posts (computer and phone) tells a member there are replies they have not read since their last visit, or that the topic itself is new to them. A click on the dot opens the first unread reply. A "Mark all read" pill in the forum filter bar and in active topics clears the dots without reloading. Members only, the last 30 days only, and the home page stays as it was. The director can turn it off in the settings (on by default).
+- **Message to the supervision, as on StarTimes:** a new red button beside Follow forum lets members write to the forum's supervision mail, in the same page as a private message. The forum staff get it in the forum mail with its red counter and in Your tasks, and their reply reaches the member signed as the forum supervision.
+- **Bot check with Cloudflare Turnstile (optional):** the director enters the site key and secret key in the members tab of the control panel, with the steps written in the box and a button to test the keys. Once on, it is asked on registration and password requests, and on sign-in only after 3 wrong attempts. Sign-in with Google and Microsoft skips it. It is off by default and follows the page language and dark mode.
+- **Search engines pack:** new topics are sent to Bing, Yandex and other engines that support IndexNow within seconds of being published (on by default; hidden topics and closed forums are never sent). A second option lets the director keep AI training bots, or AI training and AI search bots, out of the forum through robots.txt. Google and Bing search are never blocked.
+- **Followed forums on the home page:** every forum a member follows gets the followed forums icon at the end of its row, turning orange when it has new topics, in the three home layouts. Sub-forums in the forum page get the same mark.
+- **Active topics flame and high views:** the flame now shows only on topics with 10 replies or more. A new rising arrow beside it marks topics with many views (200 by default); the director can change the number or turn it off in the settings.
+- **Unread messages stand out:** in the private inbox and the forum mail, unread messages have a lemon row until they are opened.
+- **Forum icon upload:** the add and edit forum windows in the control panel can now take an icon picture from the computer. It shows in the same circle as the emoji icons without changing the row height.
+- **Quick move to the archive, as on StarTimes:** the forum staff can put a topic on the quick archive list from the first post. The supervisor or deputy of the forum approves or rejects it, from the topic, the forum list or Your tasks.
+- **The forum's own confirm windows and message bubbles:** every question such as deleting a topic or reply, removing a friend or rejecting a request now opens a forum window in the forum colours instead of the browser box, and results show in green or red bubbles that survive a page reload.
+- **Fix: staff replies from the forum mail:** a reply by the forum staff now reaches the member signed as the forum supervision, instead of going back into the forum mail.
+- **Fix: medal pictures in the control panel:** uploading a medal picture from the medals and descriptions tab works again.
+- **Fix: live chat and saved passwords:** browsers no longer offer saved passwords over the chat message box.
+- **Fix: share button for visitors:** visitors now see the share button and its menu, and the best answer box, with their proper look.
+- **Fix: colour styles and dark mode:** the Last reply and Last page pills in active topics and the notice buttons after sending a message or registering keep their own colours under every style and in dark mode.
+
 ## 2.7.5 (December 2026)
 
 Docker tags: `latest`, `v2.7.5`, `2.7.5` and `2.7`.
